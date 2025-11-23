@@ -1,0 +1,10 @@
+streamlit
+langchain-openai
+langchain-community
+langchain-core
+langchain-chroma
+chromadb
+pypdf
+python-dotenv
+duckduckgo-search
+faiss-cpu
